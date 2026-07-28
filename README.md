@@ -4,5 +4,15 @@ This repository contains raw results for the manuscript ["Benchmarking Simulatio
 
 > https://github.com/sbi-benchmark/results/tree/main/benchmarking_sbi
 
-The total size of this repository is ~17.5 GB and its contents are stored on LFS. To download it, make sure to have [Git LFS](https://git-lfs.github.com) installed.
+## Downloading the data
+
+The raw run data (~17.5 GB, ~148k files) has moved to the Hugging Face Hub:
+
+> https://huggingface.co/datasets/mackelab/benchmarking_sbi_runs
+
+Download it with a single command using the [`hf` CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) (`pip install -U huggingface_hub`):
+
+```bash
+hf download mackelab/benchmarking_sbi_runs --repo-type dataset --local-dir .
+```
 
